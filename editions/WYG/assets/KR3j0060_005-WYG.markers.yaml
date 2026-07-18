@@ -316,9 +316,11 @@ markers:
       ', id: KR3j0060_WYG_005-bkkkrnewl74}
   - {type: line-break, offset: 1122, content: '', id: KR3j0060_WYG_005-5a03}
   - {type: punctuation, offset: 1131, content: (, id: KR3j0060_WYG_005-bkkpn1}
+  - {type: voice, offset: 1131, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 1134, content: /, id: KR3j0060_WYG_005-bkkpn2}
   - {type: punctuation, offset: 1137, content: ), id: KR3j0060_WYG_005-bkkpn3}
   - {type: punctuation, offset: 1145, content: (, id: KR3j0060_WYG_005-bkkpn4}
+  - {type: voice, offset: 1145, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 1146, content: /, id: KR3j0060_WYG_005-bkkpn5}
   - {type: punctuation, offset: 1147, content: ), id: KR3j0060_WYG_005-bkkpn6}
   - {type: 'kr:newline', offset: 1147, content: '
@@ -433,6 +435,7 @@ markers:
       ', id: KR3j0060_WYG_005-bkkkrnewl100}
   - {type: line-break, offset: 1504, content: '', id: KR3j0060_WYG_005-6b02}
   - {type: punctuation, offset: 1508, content: (, id: KR3j0060_WYG_005-bkkpn10}
+  - {type: voice, offset: 1508, length: 29, name: note, id: n3}
   - {type: punctuation, offset: 1523, content: /, id: KR3j0060_WYG_005-bkkpn11}
   - {type: punctuation, offset: 1537, content: ), id: KR3j0060_WYG_005-bkkpn12}
   - {type: 'kr:newline', offset: 1537, content: '
@@ -675,6 +678,7 @@ markers:
       ', id: KR3j0060_WYG_005-bkkkrnewl158}
   - {type: line-break, offset: 2453, content: '', id: KR3j0060_WYG_005-9b06}
   - {type: punctuation, offset: 2467, content: (, id: KR3j0060_WYG_005-bkkpn13}
+  - {type: voice, offset: 2467, length: 12, name: note, id: n4}
   - {type: punctuation, offset: 2473, content: /, id: KR3j0060_WYG_005-bkkpn14}
   - {type: punctuation, offset: 2479, content: ), id: KR3j0060_WYG_005-bkkpn15}
   - {type: 'kr:newline', offset: 2479, content: '
@@ -1293,4 +1297,4 @@ markers:
 
       ', id: KR3j0060_WYG_005-bkkkrnewl305}
   back: []
-hash: sha256:d44c8291c9be34eddde7119dba783a1d4873adaa2f2720859ccc1c1796dbb0f8
+hash: sha256:9c47aa0c2ca86e3ff8c7c532389f3c039034d1212bfc960df864ee34ca0a149b
